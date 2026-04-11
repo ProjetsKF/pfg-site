@@ -10,7 +10,7 @@
 
   <!-- Favicons -->
   <link href="assets/img/mon_ico.ico" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+   <link href="assets/img/LOGO-PNG-2.png" rel="LOGO-ASSURE-SERVICES">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -102,7 +102,7 @@ des flux logistiques.
 <li><strong>Localisation :</strong> Kolwezi – RDC</li>
 <li><strong>Statut :</strong> En développement</li>
 </ul>
-<a href="contact.php" class="btn btn-primary w-100 mt-3">Demander un devis</a>
+<a href="quote.php" class="btn btn-primary w-100 mt-3">Demander un devis</a>
 </div>
 </div>
 
@@ -115,7 +115,7 @@ des flux logistiques.
   <div class="container">
     <h3>Vous souhaitez développer une solution digitale similaire ?</h3>
     <p>PFG ASSURE SERVICES vous accompagne dans vos projets technologiques.</p>
-    <a href="contact.php" class="btn btn-primary">Demander un devis</a>
+    <a href="quote.php" class="btn btn-primary">Demander un devis</a>
   </div>
 </section>
 

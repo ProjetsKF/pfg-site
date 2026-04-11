@@ -15,10 +15,22 @@
           solutions numériques et formation professionnelle en République Démocratique du Congo.
         </p>
 
-        <div class="social-links d-flex mt-4">
-          <a href="#"><i class="bi bi-facebook"></i></a>
-          <a href="#"><i class="bi bi-linkedin"></i></a>
-          <a href="#"><i class="bi bi-instagram"></i></a>
+       <div class="social-links d-flex mt-4">
+          <a href="https://www.facebook.com/profile.php?id=61579455038407" target="_blank">
+            <i class="bi bi-facebook"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/company/pfg-assure-services-sarl/?viewAsMember=true" target="_blank">
+            <i class="bi bi-linkedin"></i>
+          </a>
+
+          <a href="https://www.instagram.com/pfg.assure.services/" target="_blank">
+            <i class="bi bi-instagram"></i>
+          </a>
+
+          <a href="https://x.com/PfgSarl5761" target="_blank">
+            <i class="bi bi-twitter-x"></i>
+          </a>
         </div>
       </div>
 

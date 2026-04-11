@@ -10,7 +10,7 @@
 
   <!-- Favicons -->
    <link href="assets/img/mon_ico.ico" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+   <link href="assets/img/LOGO-PNG-2.png" rel="LOGO-ASSURE-SERVICES">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -174,7 +174,7 @@
       <h2>Nous contacter</h2>
       <p>Pour toute question concernant cette politique :</p>
       <div class="contact-details">
-        <p><strong>Email :</strong> ndosamuna@gmail.com</p>
+        <p><strong>Email :</strong> ndosamuna@pfgassureservices.com</p>
         <p><strong>Siège :</strong> Kolwezi, République Démocratique du Congo</p>
       </div>
     </div>

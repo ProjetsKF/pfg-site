@@ -70,3 +70,54 @@
 
 .nav-menu a.active{color:#c1121f;font-weight:600}
 .nav-menu a.active::after{content:"";display:block;height:2px;background:#c1121f;margin-top:4px}
+
+
+
+
+
+
+.language-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.lang-btn {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  display: none; /* caché par défaut */
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #ccc;
+  min-width: 80px;
+  z-index: 10;
+}
+
+.dropdown-menu li {
+  padding: 5px 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.dropdown-menu li:hover {
+  background-color: #f0f0f0;
+}
+
+.flag {
+  width: 20px;
+  height: auto;
+  margin-right: 5px;
+}
+
+/* Affiche le menu au hover */
+.language-dropdown:hover .dropdown-menu {
+  display: block;
+}

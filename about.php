@@ -10,7 +10,7 @@
 
   <!-- Favicons -->
    <link href="assets/img/mon_ico.ico" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+   <link href="assets/img/LOGO-PNG-2.png" rel="LOGO-ASSURE-SERVICES">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -20,13 +20,14 @@
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/css/custom.css" rel="stylesheet">
+ 
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+   <link href="assets/css/custom.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: Constructo
@@ -94,7 +95,7 @@
 
             <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
               <div class="achievement-box">
-                <h3>25+</h3>
+                <h3>2+</h3>
                 <p>Années d’expérience cumulée</p>
               </div>
             </div>
@@ -160,7 +161,7 @@
           </div>
 
           <div class="experience-badge" data-aos="zoom-in" data-aos-delay="500">
-            <span>4+</span>
+            <span>2+</span>
             <p>Années d’engagement professionnel</p>
           </div>
 

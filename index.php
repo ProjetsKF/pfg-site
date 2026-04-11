@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="utf-8">
@@ -10,7 +11,7 @@
 
   <!-- Favicons -->
   <link href="assets/img/mon_ico.ico" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/LOGO-PNG-2.png" rel="LOGO-ASSURE-SERVICES">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -30,6 +31,9 @@
 <!-- Custom CSS (toujours en dernier) -->
 <link href="assets/css/custom.css" rel="stylesheet">
 
+
+
+
   <!-- =======================================================
   * Template Name: Constructo
   * Template URL: https://bootstrapmade.com/constructo-bootstrap-construction-template/
@@ -37,6 +41,24 @@
   * Author: BootstrapMade.com
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
+
+      <style>
+        
+        /* FIX ABSOLU TITRE – MOBILE */
+      @media (max-width: 768px) {
+
+        h2 {
+          line-height: 1.4 !important;
+          height: auto !important;
+          min-height: auto !important;
+          white-space: normal !important;
+          transform: none !important;
+        }
+
+      }
+
+      </style>
+
 </head>
 
 <body class="index-page">
@@ -171,7 +193,7 @@
               </div>
               <div class="testimonial-footer">
                 <div class="author-info">
-                  <img src="assets/img/person/person-f-12.PNG" alt="Auteur" class="author-avatar">
+                  <img src="assets/img/person/person-f-12.png" alt="Auteur" class="author-avatar">
                   <div class="author-details">
                     <h4>Grace Kalala</h4>
                     <span class="role">Directrice des Opérations</span>
@@ -205,7 +227,7 @@
               </div>
               <div class="testimonial-footer">
                 <div class="author-info">
-                  <img src="assets/img/person/person-m-14.PNG" alt="Auteur" class="author-avatar">
+                  <img src="assets/img/person/person-m-14.png" alt="Auteur" class="author-avatar">
                   <div class="author-details">
                     <h4>Patrick Mulumba</h4>
                     <span class="role">Chef de Projet</span>
@@ -240,7 +262,7 @@
                 </div>
                 <div class="testimonial-footer">
                   <div class="author-info">
-                    <img src="assets/img/person/person-f-11.PNG" alt="Auteur" class="author-avatar">
+                    <img src="assets/img/person/person-f-11.png" alt="Auteur" class="author-avatar">
                     <div class="author-details">
                       <h4>Esther Kabongo</h4>
                       <span class="role">Responsable Transformation Digitale</span>
@@ -270,7 +292,7 @@
     <section id="certifications" class="certifications section">
 
       <!-- Section Title -->
-     <div class="container section-title">
+  <div class="container section-title">
   <h2>Entreprise Fiable & Professionnelle</h2>
   <p>
     PFG ASSURE SERVICES SARL s’engage à fournir des solutions structurées, 
@@ -388,7 +410,7 @@
     <div class="col-lg-3 col-sm-6">
       <div class="achievement-item">
         <i class="bi bi-award"></i>
-        <h3>15+</h3>
+        <h3>5+</h3>
         <p>Distinctions professionnelles</p>
       </div>
     </div>
@@ -412,7 +434,7 @@
     <div class="col-lg-3 col-sm-6">
       <div class="achievement-item">
         <i class="bi bi-people"></i>
-        <h3>350+</h3>
+        <h3>150+</h3>
         <p>Clients satisfaits</p>
       </div>
     </div>

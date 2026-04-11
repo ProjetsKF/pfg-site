@@ -10,7 +10,7 @@
 
   <!-- Favicons -->
   <link href="assets/img/mon_ico.ico" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+   <link href="assets/img/LOGO-PNG-2.png" rel="LOGO-ASSURE-SERVICES">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">

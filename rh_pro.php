@@ -10,7 +10,7 @@
 
   <!-- Favicons -->
   <link href="assets/img/mon_ico.ico" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+   <link href="assets/img/LOGO-PNG-2.png" rel="LOGO-ASSURE-SERVICES">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -108,7 +108,7 @@ et optimisation de la performance globale.
     <div class="cta-container text-center mt-5" data-aos="fade-up" data-aos-delay="300">
       <h3>Prêt à démarrer votre projet ?</h3>
       <p>Contactez-nous pour un accompagnement professionnel et structuré.</p>
-       <a href="contact.php" class="btn btn-primary">Demander un devis</a>
+       <a href="quote.php" class="btn btn-primary">Demander un devis</a>
     </div>
 </div>
 

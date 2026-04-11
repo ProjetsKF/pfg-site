@@ -10,7 +10,7 @@
 
   <!-- Favicons -->
    <link href="assets/img/mon_ico.ico" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/LOGO-PNG-2.png" rel="LOGO-ASSURE-SERVICES">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -67,15 +67,15 @@
   <div class="team-card featured">
     <div class="team-header">
       <div class="team-image">
-        <img src="assets/img/construction/jules.JPG" class="img-fluid" alt="SABITI OMARI JULES">
+        <img src="assets/img/construction/jules.jpg" class="img-fluid" alt="SABITI OMARI JULES">
         <div class="experience-badge">Gérant</div>
       </div>
       <div class="team-info">
         <h4>SABITI OMARI JULES</h4>
         <span class="position">Gérant – PFG ASSURE SERVICES SARL</span>
         <div class="contact-info">
-          <a href="mailto:ndosamuna@gmail.com">
-            <i class="bi bi-envelope"></i> ndosamuna@gmail.com
+          <a href="mailto:ndosamuna@pfgassureservices.com">
+            <i class="bi bi-envelope"></i> ndosamuna@pfgassureservices.com
           </a>
           <a href="tel:+243821222509">
             <i class="bi bi-telephone"></i> +243 821 222 509
@@ -132,6 +132,8 @@
       </div>
     </div>
 
+    
+
     <div class="team-details">
       <p>
         Responsable Marketing de PFG ASSURE SERVICES SARL, 
@@ -161,10 +163,10 @@
 </div>
 <!-- End Featured Team Member -->
 
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
   <div class="team-card compact">
     <div class="member-photo">
-      <img src="assets/img/construction/pre.JPG" class="img-fluid" alt="AZIZA MAKOSA DIVINE PRECIEUSE">
+      <img src="assets/img/construction/pre.JPG" class="img-fluid" alt="MUKENDI MUSHIYA STEPHANIE">
       <div class="hover-overlay">
         <div class="overlay-content">
           <h5>MUKENDI MUSHIYA STEPHANIE</h5>

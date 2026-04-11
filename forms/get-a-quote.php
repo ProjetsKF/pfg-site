@@ -12,9 +12,9 @@ $mail->CharSet = 'UTF-8';
 $mail->Encoding = 'base64';
 
 $mail->isSMTP();
-$mail->Host       = 'mail.franckysabiti.com';
+$mail->Host       = 'mail.pfgassureservices.com';
 $mail->SMTPAuth   = true;
-$mail->Username   = 'contact@franckysabiti.com';
+$mail->Username   = 'contact@pfgassureservices.com';
 $mail->Password   = 'TON_MOT_DE_PASSE';
 $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
 $mail->Port       = 465;
@@ -29,18 +29,18 @@ try {
 
     // SMTP CONFIGURATION (Hostinger / cPanel)
     $mail->isSMTP();
-    $mail->Host       = 'mail.franckysabiti.com';
+    $mail->Host       = 'mail.pfgassureservices.com';
     $mail->SMTPAuth   = true;
-    $mail->Username   = 'contact@franckysabiti.com';
-    $mail->Password   = '0994699173Francky';
+    $mail->Username   = 'contact@pfgassureservices.com';
+    $mail->Password   = '0994699173PfgAssure';
     $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS; // SSL
     $mail->Port       = 465;
 
     // Expéditeur
-    $mail->setFrom('contact@franckysabiti.com', 'PFG ASSURE SERVICES');
+    $mail->setFrom('contact@pfgassureservices.com', 'PFG ASSURE SERVICES');
 
     // Destinataire
-    $mail->addAddress('contact@franckysabiti.com');
+    $mail->addAddress('contact@pfgassureservices.com');
 
     // Pour pouvoir répondre directement au client
     $mail->addReplyTo($email, $name);
@@ -64,7 +64,7 @@ try {
 </div>
 ';
 
-$mail->addEmbeddedImage(__DIR__ . '/../assets/img/pfg.JPG', 'logo_pfg');
+$mail->addEmbeddedImage(__DIR__ . '/../assets/img/pfg.jpg', 'logo_pfg');
 
     $mail->send();
     echo 'OK';

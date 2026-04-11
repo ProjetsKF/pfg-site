@@ -22,15 +22,15 @@ try {
 
     // CONFIGURATION SMTP (celle que tu utilises déjà)
     $mail->isSMTP();
-    $mail->Host       = 'mail.franckysabiti.com';
+    $mail->Host       = 'mail.pfgassureservices.com';
     $mail->SMTPAuth   = true;
-    $mail->Username   = 'contact@franckysabiti.com';
-    $mail->Password   = '0994699173Francky';
+    $mail->Username   = 'contact@pfgassureservices.com';
+    $mail->Password   = '0994699173PfgAssure';
     $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
     $mail->Port       = 465;
 
-    $mail->setFrom('contact@franckysabiti.com', 'PFG ASSURE SERVICES');
-    $mail->addAddress('contact@franckysabiti.com');
+    $mail->setFrom('contact@pfgassureservices.com', 'PFG ASSURE SERVICES');
+    $mail->addAddress('contact@pfgassureservices.com');
     $mail->addReplyTo($email, $name);
 
     $mail->isHTML(true);
@@ -67,7 +67,7 @@ try {
 ";
 
 $mail->addEmbeddedImage(
-    __DIR__ . '/../assets/img/pfg.JPG', // chemin réel
+    __DIR__ . '/../assets/img/pfg.jpg', // chemin réel
     'logo_pfg',                                // CID (identifiant)
     'pfg.JPG'                                  // nom interne
 );
