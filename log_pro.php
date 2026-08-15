@@ -1,11 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
  <title> Projets | Plateforme Digitale de Gestion Logistique | PFG ASSURE SERVICES</title>
-  <meta name="description" content="">
+  <meta name="description" content="Découvrez la plateforme digitale de gestion logistique présentée par PFG ASSURE SERVICES, ses fonctionnalités et les besoins opérationnels couverts.">
+  <link rel="canonical" href="https://www.pfgassureservices.com/log_pro.php">
+  <link rel="alternate" hreflang="fr" href="https://www.pfgassureservices.com/log_pro.php">
+  <link rel="alternate" hreflang="en" href="https://www.pfgassureservices.com/en/log_pro.php">
+  <link rel="alternate" hreflang="x-default" href="https://www.pfgassureservices.com/log_pro.php">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CD">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Projets | Plateforme Digitale de Gestion Logistique | PFG ASSURE SERVICES">
+  <meta property="og:description" content="Découvrez la plateforme digitale de gestion logistique présentée par PFG ASSURE SERVICES, ses fonctionnalités et les besoins opérationnels couverts.">
+  <meta property="og:url" content="https://www.pfgassureservices.com/log_pro.php">
+  <meta property="og:image" content="https://www.pfgassureservices.com/assets/img/construction/log.JPG">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -22,8 +33,6 @@
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
    <link href="assets/css/custom.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -130,10 +139,7 @@ des flux logistiques.
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>

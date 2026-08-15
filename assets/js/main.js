@@ -41,6 +41,7 @@
    */
   document.querySelectorAll('#navmenu a').forEach(navmenu => {
     navmenu.addEventListener('click', () => {
+      if (navmenu.classList.contains('toggle-dropdown')) return;
       if (document.querySelector('.mobile-nav-active')) {
         mobileNavToogle();
       }
@@ -54,8 +55,11 @@
   document.querySelectorAll('.navmenu .toggle-dropdown').forEach(navmenu => {
     navmenu.addEventListener('click', function(e) {
       e.preventDefault();
-      this.parentNode.classList.toggle('active');
-      this.parentNode.nextElementSibling.classList.toggle('dropdown-active');
+      const submenu = this.nextElementSibling;
+      if (!submenu) return;
+      this.classList.toggle('active');
+      submenu.classList.toggle('dropdown-active');
+      this.setAttribute('aria-expanded', submenu.classList.contains('dropdown-active') ? 'true' : 'false');
       e.stopImmediatePropagation();
     });
   });
@@ -95,6 +99,8 @@
    * Animation on scroll function and init
    */
   function aosInit() {
+    if (typeof AOS === 'undefined') return;
+
     AOS.init({
       duration: 600,
       easing: 'ease-in-out',
@@ -108,7 +114,11 @@
    * Init swiper sliders
    */
   function initSwiper() {
-    document.querySelectorAll(".init-swiper").forEach(function(swiperElement) {
+    const swiperElements = document.querySelectorAll(".init-swiper");
+
+    if (!swiperElements.length || typeof Swiper === 'undefined') return;
+
+    swiperElements.forEach(function(swiperElement) {
       let config = JSON.parse(
         swiperElement.querySelector(".swiper-config").innerHTML.trim()
       );
@@ -126,8 +136,10 @@
   /**
    * Initiate glightbox
    */
-  const glightbox = GLightbox({
-    selector: '.glightbox'
-  });
+  if (document.querySelector('.glightbox') && typeof GLightbox !== 'undefined') {
+    GLightbox({
+      selector: '.glightbox'
+    });
+  }
 
 })();

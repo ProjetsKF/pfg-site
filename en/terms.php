@@ -7,6 +7,17 @@
 
     <title>Terms of Service - PFG ASSURE SERVICES</title>
     <meta name="description" content="Terms of service of PFG ASSURE SERVICES governing the use of our website and services.">
+    <link rel="canonical" href="https://www.pfgassureservices.com/en/terms.php">
+    <link rel="alternate" hreflang="fr" href="https://www.pfgassureservices.com/terms.php">
+    <link rel="alternate" hreflang="en" href="https://www.pfgassureservices.com/en/terms.php">
+    <link rel="alternate" hreflang="x-default" href="https://www.pfgassureservices.com/terms.php">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fr_CD">
+    <meta property="og:title" content="Terms of Service - PFG ASSURE SERVICES">
+    <meta property="og:description" content="Terms of service of PFG ASSURE SERVICES governing the use of our website and services.">
+    <meta property="og:url" content="https://www.pfgassureservices.com/en/terms.php">
+    <meta property="og:image" content="https://www.pfgassureservices.com/assets/img/construction/debut.JPG">
     <meta name="keywords" content="terms, conditions, service, legal, PFG ASSURE SERVICES">
 
     <!-- Favicons -->
@@ -23,8 +34,6 @@
     <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
     <link href="../assets/css/custom.css" rel="stylesheet">
     <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-    <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
     <!-- Main CSS -->
     <link href="../assets/css/main.css" rel="stylesheet">
@@ -263,10 +272,7 @@
 
 <!-- Vendor JS -->
 <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="../assets/vendor/php-email-form/validate.js"></script>
 <script src="../assets/vendor/aos/aos.js"></script>
-<script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
-<script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
 
 <!-- Main JS -->
 <script src="../assets/js/main.js"></script>

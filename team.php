@@ -1,11 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title> Equipe | PFG ASSURE SERVICES SARL RDC</title>
-  <meta name="description" content="">
+  <meta name="description" content="Découvrez l’équipe de PFG ASSURE SERVICES SARL, ses responsabilités et les compétences mobilisées pour accompagner les projets de l’entreprise.">
+  <link rel="canonical" href="https://www.pfgassureservices.com/team.php">
+  <link rel="alternate" hreflang="fr" href="https://www.pfgassureservices.com/team.php">
+  <link rel="alternate" hreflang="en" href="https://www.pfgassureservices.com/en/team.php">
+  <link rel="alternate" hreflang="x-default" href="https://www.pfgassureservices.com/team.php">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CD">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Equipe | PFG ASSURE SERVICES SARL RDC">
+  <meta property="og:description" content="Découvrez l’équipe de PFG ASSURE SERVICES SARL, ses responsabilités et les compétences mobilisées pour accompagner les projets de l’entreprise.">
+  <meta property="og:url" content="https://www.pfgassureservices.com/team.php">
+  <meta property="og:image" content="https://www.pfgassureservices.com/assets/img/construction/debut.JPG">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -22,8 +33,6 @@
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/css/custom.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -122,11 +131,11 @@
         <h4>AZIZA MAKOSA DIVINE PRECIEUSE </h4>
         <span class="position">Responsable Marketing</span>
         <div class="contact-info">
-          <a href="mailto:contact@assureservices.cd">
-            <i class="bi bi-envelope"></i> contact@assureservices.cd
+          <a href="mailto:contact@pfgassureservices.com">
+            <i class="bi bi-envelope"></i> contact@pfgassureservices.com
           </a>
           <a href="tel:+243821222509">
-            <i class="bi bi-telephone"></i> +243 000 000 000
+            <i class="bi bi-telephone"></i> +243 821 222 509
           </a>
         </div>
       </div>
@@ -172,7 +181,7 @@
           <h5>MUKENDI MUSHIYA STEPHANIE</h5>
           <span>Directrice Administrative & Financière</span>
           <div class="quick-contact">
-            <a href="mailto:contact@assureservices.cd"><i class="bi bi-envelope"></i></a>
+            <a href="mailto:contact@pfgassureservices.com"><i class="bi bi-envelope"></i></a>
             <a href="tel:+243821222509"><i class="bi bi-telephone"></i></a>
             <a href="#"><i class="bi bi-linkedin"></i></a>
           </div>
@@ -200,7 +209,7 @@
           <h5>John YAV</h5>
           <span>Responsable IT</span>
           <div class="quick-contact">
-            <a href="mailto:contact@assureservices.cd"><i class="bi bi-envelope"></i></a>
+            <a href="mailto:contact@pfgassureservices.com"><i class="bi bi-envelope"></i></a>
             <a href="tel:+243821222509"><i class="bi bi-telephone"></i></a>
             <a href="#"><i class="bi bi-linkedin"></i></a>
           </div>
@@ -219,34 +228,6 @@
 </div>
 <!-- End Compact Team Member -->
 
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="team-card compact">
-              <div class="member-photo">
-                <img src="assets/img/construction/team-5.webp" class="img-fluid" alt="">
-                <div class="hover-overlay">
-                  <div class="overlay-content">
-                    <h5>Robert Martinez</h5>
-                    <span>Equipment Operator</span>
-                    <div class="quick-contact">
-                      <a href="#"><i class="bi bi-envelope"></i></a>
-                      <a href="#"><i class="bi bi-telephone"></i></a>
-                      <a href="#"><i class="bi bi-linkedin"></i></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="member-summary">
-                <h5>Robert Martinez</h5>
-                <span>Equipment Operator</span>
-                <div class="skills">
-                  <span class="skill-tag">Heavy Equipment</span>
-                  <span class="skill-tag">10+ Years</span>
-                </div>
-              </div>
-            </div>
-          </div><!-- End Compact Team Member -->
-
-         
         </div>
 
       </div>
@@ -265,10 +246,7 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>

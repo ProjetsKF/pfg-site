@@ -1,3 +1,8 @@
+<?php
+require_once __DIR__ . '/includes/form-security.php';
+$formCsrfToken = pfg_form_csrf_token();
+$turnstileSiteKey = pfg_turnstile_site_key();
+?>
 
 <!DOCTYPE html>
 <html lang="fr">
@@ -5,8 +10,42 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title> Acceuil | PFG ASSURE SERVICES SARL RDC</title>
-  <meta name="description" content="">
+<title> Accueil | PFG ASSURE SERVICES SARL RDC</title>
+  <meta name="description" content="PFG ASSURE SERVICES SARL accompagne les entreprises en RDC dans le numérique, les ressources humaines, le BTP, la logistique et le conseil.">
+  <link rel="canonical" href="https://www.pfgassureservices.com/">
+  <link rel="alternate" hreflang="fr" href="https://www.pfgassureservices.com/">
+  <link rel="alternate" hreflang="en" href="https://www.pfgassureservices.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.pfgassureservices.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CD">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Accueil | PFG ASSURE SERVICES SARL RDC">
+  <meta property="og:description" content="PFG ASSURE SERVICES SARL accompagne les entreprises en RDC dans le numérique, les ressources humaines, le BTP, la logistique et le conseil.">
+  <meta property="og:url" content="https://www.pfgassureservices.com/">
+  <meta property="og:image" content="https://www.pfgassureservices.com/assets/img/construction/debut.JPG">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PFG ASSURE SERVICES SARL",
+    "url": "https://www.pfgassureservices.com/",
+    "logo": "https://www.pfgassureservices.com/assets/img/LOGO-PNG-2.png",
+    "email": "contact@pfgassureservices.com",
+    "telephone": "+243 821 222 509",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "02 Avenue Fridolin Mutunda, Quartier Joli Site, Commune de Manika",
+      "addressLocality": "Kolwezi",
+      "addressCountry": "CD"
+    },
+    "sameAs": [
+      "https://x.com/PfgSarl5761",
+      "https://www.facebook.com/profile.php?id=61579455038407",
+      "https://www.instagram.com/pfg.assure.services/",
+      "https://www.linkedin.com/company/pfg-assure-services-sarl/?viewAsMember=true"
+    ]
+  }
+  </script>
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -23,7 +62,6 @@
 <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
 <link href="assets/vendor/aos/aos.css" rel="stylesheet">
 <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-<link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
 <!-- Main CSS File -->
 <link href="assets/css/main.css" rel="stylesheet">
@@ -69,6 +107,10 @@
 
     <!-- Hero Section -->
 <section id="hero" class="hero section">
+
+  <video class="hero-bg-video" autoplay muted loop playsinline preload="auto" poster="assets/img/construction/backindex.gif" aria-hidden="true">
+    <source src="assets/img/ind1.mp4" type="video/mp4">
+  </video>
 
   <div class="container" data-aos="fade-up" data-aos-delay="100">
 
@@ -497,20 +539,25 @@
             </div>
 
             <form action="forms/get-a-quote.php" method="post" class="php-email-form">
+              <input type="hidden" name="csrf_token" value="<?php echo pfg_form_escape($formCsrfToken); ?>">
+              <div class="pfg-honeypot" aria-hidden="true">
+                <label for="home-company-website">Ne pas remplir ce champ</label>
+                <input type="text" id="home-company-website" name="company_website" tabindex="-1" autocomplete="off">
+              </div>
               <div class="row g-3">
                 <div class="col-md-6">
                   <div class="form-group">
-                    <input type="text" name="name" class="form-control" placeholder="Votre nom" required="">
+                    <input type="text" name="name" class="form-control" placeholder="Votre nom" maxlength="120" required="">
                   </div>
                 </div>
                 <div class="col-md-6">
                   <div class="form-group">
-                    <input type="email" name="email" class="form-control" placeholder="Votre email" required="">
+                    <input type="email" name="email" class="form-control" placeholder="Votre email" maxlength="254" required="">
                   </div>
                 </div>
                 <div class="col-12">
                   <div class="form-group">
-                    <input type="tel" name="phone" class="form-control" placeholder="Numéro de téléphone" required="">
+                    <input type="tel" name="phone" class="form-control" placeholder="Numéro de téléphone" maxlength="50" required="">
                   </div>
                 </div>
                 <div class="col-12">
@@ -536,10 +583,12 @@
                 </div>
                 <div class="col-12">
                   <div class="form-group">
-                    <textarea name="message" class="form-control" rows="4" placeholder="Détails de votre projet" required=""></textarea>
+                    <textarea name="message" class="form-control" rows="4" placeholder="Détails de votre projet" maxlength="5000" required=""></textarea>
                   </div>
                 </div>
               </div>
+
+              <div class="cf-turnstile" data-sitekey="<?php echo pfg_form_escape($turnstileSiteKey); ?>"></div>
 
               <div class="loading">Envoi en cours...</div>
               <div class="error-message"></div>
@@ -623,10 +672,10 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>

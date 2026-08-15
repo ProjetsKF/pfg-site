@@ -29,11 +29,11 @@
   </div>
   <!-- End Top Bar -->
 
-  <div class="branding d-flex align-items-cente">
+  <div class="branding d-flex align-items-center">
     <div class="container position-relative d-flex align-items-center justify-content-between">
 
       <!-- ✅ Logo → Home EN -->
-      <a href="home.php" class="logo d-flex align-items-center">
+      <a href="index.php" class="logo d-flex align-items-center">
         <img src="../assets/img/LOGO-PNG-1.png" alt="PFG ASSURE SERVICES Logo" style="max-height: 60px;">
       </a>
 
@@ -42,7 +42,7 @@
         <ul class="nav-menu">
 
           <li>
-            <a href="home.php" class="<?= $p=='home.php'?'active':'' ?>">
+            <a href="index.php" class="<?= $p=='index.php'?'active':'' ?>">
               <i class="bi bi-house"></i><span>Home</span>
             </a>
           </li>
@@ -72,7 +72,7 @@
           </li>
 
           <li class="dropdown">
-            <a href="#">
+            <a href="#" class="toggle-dropdown" aria-haspopup="true" aria-expanded="false">
               <i class="bi bi-grid"></i><span>More</span>
               <i class="bi bi-chevron-down ms-auto"></i>
             </a>

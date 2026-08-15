@@ -1,476 +1,302 @@
+<?php
+$services = array(
+    'informatique' => array(
+        'title' => 'Informatique & Numérique',
+        'icon' => 'bi-laptop',
+        'image' => 'assets/img/construction/project-1.JPG',
+        'meta_description' => 'Solutions informatiques, assistance technique et accompagnement numérique pour les entreprises avec PFG ASSURE SERVICES SARL en RDC.',
+        'intro' => 'PFG ASSURE SERVICES accompagne les entreprises dans la mise en place de solutions informatiques adaptées à leurs besoins et à leur organisation.',
+        'description' => 'Notre intervention couvre la maintenance, l’assistance technique, la digitalisation des processus et les services numériques professionnels afin de soutenir l’utilisation quotidienne des outils digitaux.',
+        'prestations' => array(
+            array('icon' => 'bi-tools', 'title' => 'Maintenance & support IT', 'text' => 'Assistance technique et accompagnement pour les équipements et outils informatiques.'),
+            array('icon' => 'bi-window', 'title' => 'Solutions digitales', 'text' => 'Mise en place de solutions numériques adaptées aux activités de l’entreprise.'),
+            array('icon' => 'bi-diagram-3', 'title' => 'Digitalisation des processus', 'text' => 'Accompagnement dans l’intégration du numérique aux méthodes de travail existantes.')
+        ),
+        'needs' => array('Assistance des utilisateurs', 'Continuité des outils informatiques', 'Modernisation des processus'),
+        'benefits' => array(
+            array('icon' => 'bi-sliders', 'title' => 'Solutions adaptées', 'text' => 'Une réponse construite selon les besoins et le fonctionnement de chaque organisation.'),
+            array('icon' => 'bi-person-check', 'title' => 'Accompagnement professionnel', 'text' => 'Un appui structuré pour faciliter l’adoption et l’utilisation des outils numériques.'),
+            array('icon' => 'bi-arrow-repeat', 'title' => 'Processus mieux organisés', 'text' => 'Le numérique est mobilisé pour soutenir les activités et simplifier les opérations internes.')
+        )
+    ),
+    'ressources-humaines' => array(
+        'title' => 'Ressources Humaines',
+        'icon' => 'bi-people',
+        'image' => 'assets/img/construction/mod.JPG',
+        'meta_description' => 'Gestion administrative, structuration organisationnelle et accompagnement des équipes avec PFG ASSURE SERVICES SARL en RDC.',
+        'intro' => 'PFG ASSURE SERVICES intervient dans la gestion et le développement des ressources humaines à travers l’organisation, la formation et l’accompagnement professionnel des équipes.',
+        'description' => 'Nos prestations soutiennent les entreprises dans la gestion du personnel, la clarification de leur organisation et le renforcement des compétences nécessaires à leurs activités.',
+        'prestations' => array(
+            array('icon' => 'bi-person-vcard', 'title' => 'Gestion administrative RH', 'text' => 'Appui à l’organisation des informations et des activités administratives liées au personnel.'),
+            array('icon' => 'bi-mortarboard', 'title' => 'Formation & renforcement', 'text' => 'Accompagnement professionnel et développement des compétences des équipes.'),
+            array('icon' => 'bi-diagram-3', 'title' => 'Structuration organisationnelle', 'text' => 'Mise en place d’organigrammes, création de fiches de poste et clarification des responsabilités.')
+        ),
+        'needs' => array('Organisation des fonctions', 'Gestion du personnel', 'Développement des compétences'),
+        'benefits' => array(
+            array('icon' => 'bi-diagram-2', 'title' => 'Organisation plus claire', 'text' => 'Les rôles, fonctions et responsabilités sont mieux structurés au sein de l’entreprise.'),
+            array('icon' => 'bi-people-fill', 'title' => 'Gestion des équipes soutenue', 'text' => 'Les responsables disposent d’un accompagnement pour organiser les pratiques RH.'),
+            array('icon' => 'bi-graph-up-arrow', 'title' => 'Compétences renforcées', 'text' => 'La formation et l’accompagnement contribuent au développement professionnel des équipes.')
+        )
+    ),
+    'btp' => array(
+        'title' => 'BTP & Travaux',
+        'icon' => 'bi-tools',
+        'image' => 'assets/img/construction/btp.JPG',
+        'meta_description' => 'Travaux de construction, installations techniques, maintenance et réhabilitation avec PFG ASSURE SERVICES SARL en RDC.',
+        'intro' => 'PFG ASSURE SERVICES réalise des travaux techniques et des interventions en construction adaptés aux besoins des infrastructures professionnelles.',
+        'description' => 'Les activités couvrent notamment la maçonnerie, la plomberie, l’électricité, les installations techniques ainsi que la maintenance et la réhabilitation d’infrastructures.',
+        'prestations' => array(
+            array('icon' => 'bi-building', 'title' => 'Travaux de construction', 'text' => 'Interventions de construction et de maçonnerie selon la nature du projet.'),
+            array('icon' => 'bi-lightning-charge', 'title' => 'Installations techniques', 'text' => 'Travaux d’électricité, de plomberie et mise en place d’installations techniques.'),
+            array('icon' => 'bi-wrench-adjustable', 'title' => 'Maintenance & réhabilitation', 'text' => 'Entretien, maintenance spécialisée et remise en état des infrastructures professionnelles.')
+        ),
+        'needs' => array('Construction et aménagement', 'Installations électriques et plomberie', 'Entretien des infrastructures'),
+        'benefits' => array(
+            array('icon' => 'bi-list-check', 'title' => 'Interventions structurées', 'text' => 'Les travaux sont organisés en fonction du besoin technique identifié.'),
+            array('icon' => 'bi-tools', 'title' => 'Compétences complémentaires', 'text' => 'Plusieurs domaines techniques sont réunis pour répondre aux besoins du projet.'),
+            array('icon' => 'bi-buildings', 'title' => 'Infrastructures accompagnées', 'text' => 'Construction, maintenance et réhabilitation sont prises en compte dans une approche cohérente.')
+        )
+    ),
+    'conseil-gestion' => array(
+        'title' => 'Conseil & Gestion',
+        'icon' => 'bi-briefcase',
+        'image' => 'assets/img/construction/debut.JPG',
+        'meta_description' => 'Conseil stratégique, organisation interne et accompagnement en gestion avec PFG ASSURE SERVICES SARL en RDC.',
+        'intro' => 'PFG ASSURE SERVICES propose un accompagnement stratégique et organisationnel aux entreprises et aux PME.',
+        'description' => 'Nos interventions visent à soutenir la performance, la gestion interne et le développement des organisations grâce à une approche structurée et adaptée à leurs priorités.',
+        'prestations' => array(
+            array('icon' => 'bi-compass', 'title' => 'Appui stratégique', 'text' => 'Accompagnement dans la clarification des priorités et des orientations de l’organisation.'),
+            array('icon' => 'bi-diagram-3', 'title' => 'Organisation interne', 'text' => 'Soutien à la structuration des activités et à l’amélioration de la gestion interne.'),
+            array('icon' => 'bi-clipboard-data', 'title' => 'Accompagnement en gestion', 'text' => 'Appui professionnel pour organiser les besoins de gestion et le développement de l’entreprise.')
+        ),
+        'needs' => array('Clarification des priorités', 'Organisation des activités', 'Amélioration de la gestion interne'),
+        'benefits' => array(
+            array('icon' => 'bi-signpost-split', 'title' => 'Orientations clarifiées', 'text' => 'Les priorités sont mieux organisées pour guider les décisions de l’entreprise.'),
+            array('icon' => 'bi-grid-1x2', 'title' => 'Gestion structurée', 'text' => 'L’accompagnement aide à mettre en cohérence l’organisation et les activités internes.'),
+            array('icon' => 'bi-people', 'title' => 'Accompagnement adapté', 'text' => 'Les propositions tiennent compte du contexte et des besoins exprimés par l’organisation.')
+        )
+    ),
+    'logistique-transport' => array(
+        'title' => 'Logistique & Transport',
+        'icon' => 'bi-truck',
+        'image' => 'assets/img/construction/log.JPG',
+        'meta_description' => 'Coordination logistique, gestion des stocks et organisation des transports avec PFG ASSURE SERVICES SARL en RDC.',
+        'intro' => 'PFG ASSURE SERVICES propose des solutions de coordination logistique et des services de transport adaptés aux besoins des entreprises.',
+        'description' => 'Notre accompagnement porte sur la gestion des stocks, l’organisation des transports et l’optimisation des chaînes d’approvisionnement afin de mieux structurer les flux.',
+        'prestations' => array(
+            array('icon' => 'bi-box-seam', 'title' => 'Gestion des stocks', 'text' => 'Organisation et suivi des stocks en fonction des besoins opérationnels.'),
+            array('icon' => 'bi-truck', 'title' => 'Organisation des transports', 'text' => 'Planification et coordination des opérations de transport adaptées aux activités.'),
+            array('icon' => 'bi-arrow-left-right', 'title' => 'Gestion des flux', 'text' => 'Accompagnement dans l’organisation des mouvements et de la chaîne d’approvisionnement.')
+        ),
+        'needs' => array('Suivi des stocks', 'Planification des transports', 'Coordination des flux'),
+        'benefits' => array(
+            array('icon' => 'bi-eye', 'title' => 'Flux mieux suivis', 'text' => 'Les informations logistiques sont organisées pour faciliter le suivi des opérations.'),
+            array('icon' => 'bi-calendar-check', 'title' => 'Transport mieux coordonné', 'text' => 'La planification aide à structurer les besoins et les mouvements de transport.'),
+            array('icon' => 'bi-diagram-3', 'title' => 'Chaîne organisée', 'text' => 'Les différentes étapes logistiques sont considérées dans une approche coordonnée.')
+        )
+    ),
+    'commerce-import-export' => array(
+        'title' => 'Commerce & Import-Export',
+        'icon' => 'bi-globe',
+        'image' => 'assets/img/construction/03.png',
+        'meta_description' => 'Vente, distribution et accompagnement des activités de commerce international avec PFG ASSURE SERVICES SARL en RDC.',
+        'intro' => 'PFG ASSURE SERVICES intervient dans les activités de vente, de distribution et de commerce international.',
+        'description' => 'Nous accompagnons les besoins commerciaux liés à la circulation des produits, à l’organisation de la distribution et aux opérations d’import-export.',
+        'prestations' => array(
+            array('icon' => 'bi-bag', 'title' => 'Vente', 'text' => 'Accompagnement des activités de vente selon les besoins commerciaux identifiés.'),
+            array('icon' => 'bi-boxes', 'title' => 'Distribution', 'text' => 'Appui à l’organisation de la distribution et à la circulation des produits.'),
+            array('icon' => 'bi-globe-americas', 'title' => 'Import-Export', 'text' => 'Accompagnement des opérations relevant du commerce international.')
+        ),
+        'needs' => array('Activités de vente', 'Organisation de la distribution', 'Opérations de commerce international'),
+        'benefits' => array(
+            array('icon' => 'bi-link-45deg', 'title' => 'Activités coordonnées', 'text' => 'Les besoins de vente et de distribution sont abordés dans une logique cohérente.'),
+            array('icon' => 'bi-arrows-move', 'title' => 'Circulation organisée', 'text' => 'L’accompagnement soutient l’organisation des flux commerciaux et des produits.'),
+            array('icon' => 'bi-person-check', 'title' => 'Appui adapté', 'text' => 'L’intervention est définie selon la nature de l’activité commerciale exprimée.')
+        )
+    )
+);
+
+$serviceSlug = '';
+if (isset($_GET['service']) && is_string($_GET['service'])) {
+    $serviceSlug = $_GET['service'];
+}
+
+$service = isset($services[$serviceSlug]) ? $services[$serviceSlug] : null;
+
+if ($service === null) {
+    http_response_code(404);
+    $pageTitle = 'Service introuvable | PFG ASSURE SERVICES SARL RDC';
+    $pageDescription = 'Le service demandé est introuvable. Consultez les services proposés par PFG ASSURE SERVICES SARL.';
+} else {
+    $pageTitle = $service['title'] . ' | PFG ASSURE SERVICES SARL RDC';
+    $pageDescription = $service['meta_description'];
+}
+?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Service Details - Constructo Bootstrap Template</title>
-  <meta name="description" content="">
+  <title><?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?></title>
+  <meta name="description" content="<?php echo htmlspecialchars($pageDescription, ENT_QUOTES, 'UTF-8'); ?>">
+  <?php if ($service !== null) {
+      $seoCanonicalUrl = 'https://www.pfgassureservices.com/service-details.php?service=' . rawurlencode($serviceSlug);
+      $seoAlternateUrl = 'https://www.pfgassureservices.com/en/service-details.php?service=' . rawurlencode($serviceSlug);
+      $seoImageUrl = 'https://www.pfgassureservices.com/' . $service['image'];
+  ?>
+  <link rel="canonical" href="<?php echo htmlspecialchars($seoCanonicalUrl, ENT_QUOTES, 'UTF-8'); ?>">
+  <link rel="alternate" hreflang="fr" href="<?php echo htmlspecialchars($seoCanonicalUrl, ENT_QUOTES, 'UTF-8'); ?>">
+  <link rel="alternate" hreflang="en" href="<?php echo htmlspecialchars($seoAlternateUrl, ENT_QUOTES, 'UTF-8'); ?>">
+  <link rel="alternate" hreflang="x-default" href="<?php echo htmlspecialchars($seoCanonicalUrl, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CD">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="<?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta property="og:description" content="<?php echo htmlspecialchars($pageDescription, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta property="og:url" content="<?php echo htmlspecialchars($seoCanonicalUrl, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta property="og:image" content="<?php echo htmlspecialchars($seoImageUrl, ENT_QUOTES, 'UTF-8'); ?>">
+  <?php } ?>
   <meta name="keywords" content="">
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
+  <link href="assets/img/mon_ico.ico" rel="icon">
+  <link href="assets/img/LOGO-PNG-2.png" rel="LOGO-ASSURE-SERVICES">
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Constructo
-  * Template URL: https://bootstrapmade.com/constructo-bootstrap-construction-template/
-  * Updated: Aug 30 2025 with Bootstrap v5.3.8
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
 <body class="service-details-page">
-
-  <header id="header" class="header sticky-top">
-
-    <div class="topbar d-flex align-items-center dark-background">
-      <div class="container d-flex justify-content-center justify-content-md-between">
-        <div class="contact-info d-flex align-items-center">
-          <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:contact@example.com">contact@example.com</a></i>
-          <i class="bi bi-phone d-flex align-items-center ms-4"><span>+1 5589 55488 55</span></i>
-        </div>
-        <div class="social-links d-none d-md-flex align-items-center">
-          <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-          <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-          <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
-        </div>
-      </div>
-    </div><!-- End Top Bar -->
-
-    <div class="branding d-flex align-items-cente">
-
-      <div class="container position-relative d-flex align-items-center justify-content-between">
-        <a href="index.html" class="logo d-flex align-items-center">
-          <!-- Uncomment the line below if you also wish to use an image logo -->
-          <!-- <img src="assets/img/logo.webp" alt=""> -->
-          <h1 class="sitename">Constructo</h1>
-        </a>
-
-        <nav id="navmenu" class="navmenu">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="team.html">Team</a></li>
-            <li class="dropdown"><a href="#"><span>More Pages</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-              <ul>
-                <li><a href="service-details.html" class="active">Service Details</a></li>
-                <li><a href="project-details.html">Project Details</a></li>
-                <li><a href="quote.html">Quote Form</a></li>
-                <li><a href="terms.html">Terms</a></li>
-                <li><a href="privacy.html">Privacy</a></li>
-                <li><a href="404.html">404</a></li>
-              </ul>
-            </li>
-            <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-              <ul>
-                <li><a href="#">Dropdown 1</a></li>
-                <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                  <ul>
-                    <li><a href="#">Deep Dropdown 1</a></li>
-                    <li><a href="#">Deep Dropdown 2</a></li>
-                    <li><a href="#">Deep Dropdown 3</a></li>
-                    <li><a href="#">Deep Dropdown 4</a></li>
-                    <li><a href="#">Deep Dropdown 5</a></li>
-                  </ul>
-                </li>
-                <li><a href="#">Dropdown 2</a></li>
-                <li><a href="#">Dropdown 3</a></li>
-                <li><a href="#">Dropdown 4</a></li>
-              </ul>
-            </li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-        </nav>
-
-      </div>
-
-    </div>
-
-  </header>
+  <?php include 'includes/header.php'; ?>
 
   <main class="main">
-
-    <!-- Page Title -->
     <div class="page-title light-background">
       <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">Service Details</h1>
+        <h1 class="mb-2 mb-lg-0"><?php echo $service === null ? 'Service introuvable' : htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8'); ?></h1>
         <nav class="breadcrumbs">
           <ol>
-            <li><a href="index.html">Home</a></li>
-            <li class="current">Service Details</li>
+            <li><a href="index.php">Accueil</a></li>
+            <li><a href="services.php">Services</a></li>
+            <li class="current"><?php echo $service === null ? 'Introuvable' : htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8'); ?></li>
           </ol>
         </nav>
       </div>
-    </div><!-- End Page Title -->
+    </div>
 
-    <!-- Service Details Section -->
-    <section id="service-details" class="service-details section">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row">
-          <div class="col-lg-4 order-lg-2">
-            <div class="service-sidebar" data-aos="fade-left" data-aos-delay="200">
-
-              <div class="service-overview-card">
-                <div class="service-icon">
-                  <i class="bi bi-building"></i>
-                </div>
-                <h3>Commercial Construction</h3>
-                <p>Nulla facilisi morbi tempus iaculis urna id volutpat lacus laoreet non curabitur gravida.</p>
-                <div class="service-stats">
-                  <div class="stat-item">
-                    <span class="stat-number">150+</span>
-                    <span class="stat-label">Projects Completed</span>
-                  </div>
-                  <div class="stat-item">
-                    <span class="stat-number">25</span>
-                    <span class="stat-label">Years Experience</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="quick-info-card">
-                <h4>Project Information</h4>
-                <div class="info-grid">
-                  <div class="info-row">
-                    <span class="label">Duration:</span>
-                    <span class="value">6-18 months</span>
-                  </div>
-                  <div class="info-row">
-                    <span class="label">Investment:</span>
-                    <span class="value">$50k - $2M+</span>
-                  </div>
-                  <div class="info-row">
-                    <span class="label">Permit Support:</span>
-                    <span class="value">Included</span>
-                  </div>
-                  <div class="info-row">
-                    <span class="label">Warranty:</span>
-                    <span class="value">10 years</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="contact-action-card">
-                <h4>Ready to Start?</h4>
-                <p class="contact-text">Mauris blandit aliquet elit eget tincidunt nibh pulvinar a proin gravida hendrerit.</p>
-                <div class="contact-methods">
-                  <a href="tel:+15551234567" class="contact-btn">
-                    <i class="bi bi-telephone-fill"></i>
-                    <span>Call Now</span>
-                  </a>
-                  <a href="mailto:projects@example.com" class="contact-btn">
-                    <i class="bi bi-envelope-fill"></i>
-                    <span>Email Us</span>
-                  </a>
-                </div>
-                <a href="quote.html" class="btn btn-primary w-100 mt-3">Get Free Estimate</a>
-              </div>
-
-            </div><!-- End Service Sidebar -->
-          </div>
-
-          <div class="col-lg-8 order-lg-1">
-            <div class="service-main-content">
-
-              <div class="hero-section" data-aos="zoom-in" data-aos-delay="150">
-                <img src="assets/img/construction/project-5.webp" alt="Commercial Construction Services" class="img-fluid">
-                <div class="hero-overlay">
-                  <div class="hero-badge">
-                    <i class="bi bi-award"></i>
-                    <span>Licensed &amp; Insured</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="content-section" data-aos="fade-up" data-aos-delay="200">
-                <h1>Professional Commercial Construction Services</h1>
-                <div class="content-intro">
-                  <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
-                  <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores.</p>
-                </div>
-              </div>
-
-              <div class="capabilities-grid" data-aos="fade-up" data-aos-delay="250">
-                <h2>Our Capabilities</h2>
-                <div class="row g-4">
-                  <div class="col-md-6">
-                    <div class="capability-card">
-                      <div class="capability-icon">
-                        <i class="bi bi-building-gear"></i>
-                      </div>
-                      <h4>New Construction</h4>
-                      <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt.</p>
-                    </div>
-                  </div>
-                  <div class="col-md-6">
-                    <div class="capability-card">
-                      <div class="capability-icon">
-                        <i class="bi bi-tools"></i>
-                      </div>
-                      <h4>Renovations</h4>
-                      <p>Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.</p>
-                    </div>
-                  </div>
-                  <div class="col-md-6">
-                    <div class="capability-card">
-                      <div class="capability-icon">
-                        <i class="bi bi-clipboard-check"></i>
-                      </div>
-                      <h4>Project Management</h4>
-                      <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</p>
-                    </div>
-                  </div>
-                  <div class="col-md-6">
-                    <div class="capability-card">
-                      <div class="capability-icon">
-                        <i class="bi bi-shield-check"></i>
-                      </div>
-                      <h4>Quality Assurance</h4>
-                      <p>Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="methodology-section" data-aos="fade-up" data-aos-delay="300">
-                <h2>Our Methodology</h2>
-                <div class="methodology-timeline">
-                  <div class="timeline-item">
-                    <div class="timeline-marker">
-                      <span class="phase-number">1</span>
-                    </div>
-                    <div class="timeline-content">
-                      <h4>Planning &amp; Design</h4>
-                      <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
-                      <ul class="phase-features">
-                        <li>Site analysis and assessment</li>
-                        <li>Architectural drawings</li>
-                        <li>Permit acquisition</li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <div class="timeline-marker">
-                      <span class="phase-number">2</span>
-                    </div>
-                    <div class="timeline-content">
-                      <h4>Foundation &amp; Structure</h4>
-                      <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias.</p>
-                      <ul class="phase-features">
-                        <li>Site preparation and excavation</li>
-                        <li>Foundation construction</li>
-                        <li>Structural framework</li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <div class="timeline-marker">
-                      <span class="phase-number">3</span>
-                    </div>
-                    <div class="timeline-content">
-                      <h4>Construction &amp; Installation</h4>
-                      <p>Et harum quidem rerum facilis est et expedita distinctio nam libero tempore cum soluta nobis est eligendi optio cumque nihil impedit quo minus.</p>
-                      <ul class="phase-features">
-                        <li>Mechanical and electrical systems</li>
-                        <li>Interior and exterior finishing</li>
-                        <li>Quality control inspections</li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <div class="timeline-marker">
-                      <span class="phase-number">4</span>
-                    </div>
-                    <div class="timeline-content">
-                      <h4>Completion &amp; Handover</h4>
-                      <p>Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae.</p>
-                      <ul class="phase-features">
-                        <li>Final inspections and testing</li>
-                        <li>Documentation and warranties</li>
-                        <li>Project handover and training</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-            </div><!-- End Service Main Content -->
+    <?php if ($service === null) { ?>
+      <section class="section">
+        <div class="container text-center" data-aos="fade-up">
+          <div class="mx-auto p-5 bg-light rounded-4" style="max-width: 760px;">
+            <i class="bi bi-exclamation-circle display-3 text-primary"></i>
+            <h2 class="mt-4">Service introuvable</h2>
+            <p class="lead mb-4">Le service demandé n’existe pas ou n’est pas disponible à cette adresse.</p>
+            <a href="services.php" class="btn btn-primary"><i class="bi bi-arrow-left me-2"></i>Voir tous nos services</a>
           </div>
         </div>
+      </section>
+    <?php } else { ?>
+      <section id="service-details" class="service-details section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row g-5">
+            <div class="col-lg-4 order-2 order-lg-1">
+              <div class="service-sidebar">
+                <div class="service-overview-card">
+                  <div class="service-icon"><i class="bi <?php echo htmlspecialchars($service['icon'], ENT_QUOTES, 'UTF-8'); ?>"></i></div>
+                  <h3><?php echo htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8'); ?></h3>
+                  <p><?php echo htmlspecialchars($service['intro'], ENT_QUOTES, 'UTF-8'); ?></p>
+                  <a href="services.php" class="btn btn-outline-primary w-100"><i class="bi bi-grid me-2"></i>Tous les services</a>
+                </div>
 
-        <div class="portfolio-showcase mt-5" data-aos="fade-up" data-aos-delay="350">
-          <div class="showcase-header text-center">
-            <h2>Recent Commercial Projects</h2>
-            <p>Explore our portfolio of successfully completed commercial construction projects</p>
-          </div>
-          <div class="row g-4 mt-3">
-            <div class="col-lg-6">
-              <div class="project-showcase-item">
-                <div class="project-image">
-                  <img src="assets/img/construction/project-6.webp" alt="Office Building Construction" class="img-fluid">
-                  <div class="project-overlay">
-                    <div class="project-info">
-                      <h4>Downtown Office Complex</h4>
-                      <p>12-story commercial building with modern amenities</p>
-                      <a href="assets/img/construction/project-6.webp" class="view-btn glightbox">
-                        <i class="bi bi-eye"></i>
-                      </a>
-                    </div>
+                <div class="quick-info-card">
+                  <h4>Besoins couverts</h4>
+                  <ul class="list-unstyled mb-0">
+                    <?php foreach ($service['needs'] as $need) { ?>
+                      <li class="d-flex align-items-start mb-3"><i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i><span><?php echo htmlspecialchars($need, ENT_QUOTES, 'UTF-8'); ?></span></li>
+                    <?php } ?>
+                  </ul>
+                </div>
+
+                <div class="contact-action-card">
+                  <h4>Parlons de votre besoin</h4>
+                  <p class="contact-text">Contactez PFG ASSURE SERVICES pour présenter votre projet et obtenir un accompagnement adapté.</p>
+                  <div class="contact-methods">
+                    <a href="tel:+243821222509" class="contact-btn"><i class="bi bi-telephone"></i><span>Appeler</span></a>
+                    <a href="contact.php" class="contact-btn"><i class="bi bi-envelope"></i><span>Écrire</span></a>
+                  </div>
+                  <a href="quote.php" class="btn btn-primary w-100">Demander un devis</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-8 order-1 order-lg-2">
+              <div class="service-main-content">
+                <div class="hero-section">
+                  <img src="<?php echo htmlspecialchars($service['image'], ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8'); ?>" class="img-fluid">
+                  <div class="hero-overlay"><div class="hero-badge"><i class="bi <?php echo htmlspecialchars($service['icon'], ENT_QUOTES, 'UTF-8'); ?>"></i><span>Service PFG ASSURE</span></div></div>
+                </div>
+
+                <div class="content-section">
+                  <h1><?php echo htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8'); ?></h1>
+                  <div class="content-intro">
+                    <p><?php echo htmlspecialchars($service['intro'], ENT_QUOTES, 'UTF-8'); ?></p>
+                    <p><?php echo htmlspecialchars($service['description'], ENT_QUOTES, 'UTF-8'); ?></p>
+                  </div>
+                </div>
+
+                <div class="capabilities-grid">
+                  <h2>Principales prestations</h2>
+                  <div class="row g-4">
+                    <?php foreach ($service['prestations'] as $prestation) { ?>
+                      <div class="col-md-6 col-xl-4"><div class="capability-card">
+                        <div class="capability-icon"><i class="bi <?php echo htmlspecialchars($prestation['icon'], ENT_QUOTES, 'UTF-8'); ?>"></i></div>
+                        <h4><?php echo htmlspecialchars($prestation['title'], ENT_QUOTES, 'UTF-8'); ?></h4>
+                        <p><?php echo htmlspecialchars($prestation['text'], ENT_QUOTES, 'UTF-8'); ?></p>
+                      </div></div>
+                    <?php } ?>
+                  </div>
+                </div>
+
+                <div class="capabilities-grid">
+                  <h2>Notre valeur ajoutée</h2>
+                  <div class="row g-4">
+                    <?php foreach ($service['benefits'] as $benefit) { ?>
+                      <div class="col-md-6 col-xl-4"><div class="capability-card">
+                        <div class="capability-icon"><i class="bi <?php echo htmlspecialchars($benefit['icon'], ENT_QUOTES, 'UTF-8'); ?>"></i></div>
+                        <h4><?php echo htmlspecialchars($benefit['title'], ENT_QUOTES, 'UTF-8'); ?></h4>
+                        <p><?php echo htmlspecialchars($benefit['text'], ENT_QUOTES, 'UTF-8'); ?></p>
+                      </div></div>
+                    <?php } ?>
+                  </div>
+                </div>
+
+                <div class="bg-light rounded-4 p-4 p-md-5 text-center" data-aos="fade-up">
+                  <h2>Un projet lié à ce service ?</h2>
+                  <p class="mb-4">Présentez-nous votre besoin afin d’échanger sur l’accompagnement le plus adapté.</p>
+                  <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+                    <a href="quote.php" class="btn btn-primary btn-lg"><i class="bi bi-file-earmark-text me-2"></i>Demander un devis</a>
+                    <a href="contact.php" class="btn btn-outline-primary btn-lg"><i class="bi bi-chat-dots me-2"></i>Nous contacter</a>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="col-lg-6">
-              <div class="row g-4">
-                <div class="col-12">
-                  <div class="project-showcase-item">
-                    <div class="project-image">
-                      <img src="assets/img/construction/project-7.webp" alt="Retail Space Construction" class="img-fluid">
-                      <div class="project-overlay">
-                        <div class="project-info">
-                          <h4>Shopping Center Renovation</h4>
-                          <p>Complete modernization of existing retail space</p>
-                          <a href="assets/img/construction/project-7.webp" class="view-btn glightbox">
-                            <i class="bi bi-eye"></i>
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-12">
-                  <div class="project-showcase-item">
-                    <div class="project-image">
-                      <img src="assets/img/construction/project-8.webp" alt="Warehouse Construction" class="img-fluid">
-                      <div class="project-overlay">
-                        <div class="project-info">
-                          <h4>Industrial Warehouse</h4>
-                          <p>50,000 sq ft distribution facility</p>
-                          <a href="assets/img/construction/project-8.webp" class="view-btn glightbox">
-                            <i class="bi bi-eye"></i>
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
-        </div><!-- End Portfolio Showcase -->
-
-      </div>
-
-    </section><!-- /Service Details Section -->
-
+        </div>
+      </section>
+    <?php } ?>
   </main>
 
-  <footer id="footer" class="footer dark-background">
+  <?php include 'includes/footer.php'; ?>
 
-    <div class="container footer-top">
-      <div class="row gy-4">
-        <div class="col-lg-5 col-md-12 footer-about">
-          <a href="index.html" class="logo d-flex align-items-center">
-            <span class="sitename">MyWebsite</span>
-          </a>
-          <p>Cras fermentum odio eu feugiat lide par naso tierra. Justo eget nada terra videa magna derita valies darta donna mare fermentum iaculis eu non diam phasellus.</p>
-          <div class="social-links d-flex mt-4">
-            <a href=""><i class="bi bi-twitter-x"></i></a>
-            <a href=""><i class="bi bi-facebook"></i></a>
-            <a href=""><i class="bi bi-instagram"></i></a>
-            <a href=""><i class="bi bi-linkedin"></i></a>
-          </div>
-        </div>
-
-        <div class="col-lg-2 col-6 footer-links">
-          <h4>Useful Links</h4>
-          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About us</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Terms of service</a></li>
-            <li><a href="#">Privacy policy</a></li>
-          </ul>
-        </div>
-
-        <div class="col-lg-2 col-6 footer-links">
-          <h4>Our Services</h4>
-          <ul>
-            <li><a href="#">Web Design</a></li>
-            <li><a href="#">Web Development</a></li>
-            <li><a href="#">Product Management</a></li>
-            <li><a href="#">Marketing</a></li>
-            <li><a href="#">Graphic Design</a></li>
-          </ul>
-        </div>
-
-        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
-          <h4>Contact Us</h4>
-          <p>A108 Adam Street</p>
-          <p>New York, NY 535022</p>
-          <p>United States</p>
-          <p class="mt-4"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
-          <p><strong>Email:</strong> <span>info@example.com</span></p>
-        </div>
-
-      </div>
-    </div>
-
-    <div class="container copyright text-center mt-4">
-      <p>© <span>Copyright</span> <strong class="px-1 sitename">Constructo</strong> <span>All Rights Reserved</span></p>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
-      </div>
-    </div>
-
-  </footer>
-
-  <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
   <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-
-  <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
-
 </body>
 
 </html>

@@ -59,14 +59,17 @@
       if( response.ok ) {
         return response.text();
       } else {
-        throw new Error(`${response.status} ${response.statusText} ${response.url}`); 
+        throw new Error(document.documentElement.lang === 'fr'
+          ? 'La demande n’a pas pu être traitée. Veuillez réessayer.'
+          : 'The request could not be processed. Please try again.');
       }
     })
     .then(data => {
       thisForm.querySelector('.loading').classList.remove('d-block');
       if (data.trim() == 'OK') {
         thisForm.querySelector('.sent-message').classList.add('d-block');
-        thisForm.reset(); 
+        thisForm.reset();
+        resetTurnstile(thisForm);
       } else {
         throw new Error(data ? data : 'Form submission failed and no error message returned from: ' + action); 
       }
@@ -78,8 +81,21 @@
 
   function displayError(thisForm, error) {
     thisForm.querySelector('.loading').classList.remove('d-block');
-    thisForm.querySelector('.error-message').innerHTML = error;
+    thisForm.querySelector('.error-message').textContent = error instanceof Error ? error.message : String(error);
     thisForm.querySelector('.error-message').classList.add('d-block');
+    resetTurnstile(thisForm);
+  }
+
+  function resetTurnstile(thisForm) {
+    if (thisForm.querySelector('.cf-turnstile')
+      && typeof window.turnstile !== 'undefined'
+      && typeof window.turnstile.reset === 'function') {
+      try {
+        window.turnstile.reset();
+      } catch (error) {
+        // The widget may not have finished rendering yet.
+      }
+    }
   }
 
 })();

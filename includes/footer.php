@@ -39,10 +39,10 @@
         <h4>Liens utiles</h4>
         <ul>
           <li><a href="index.php">Accueil</a></li>
-          <li><a href="index.php?page=about">À propos</a></li>
-          <li><a href="index.php?page=services">Services</a></li>
-          <li><a href="index.php?page=projects">Projets</a></li>
-          <li><a href="index.php?page=contact">Contact</a></li>
+          <li><a href="about.php">À propos</a></li>
+          <li><a href="services.php">Services</a></li>
+          <li><a href="projects.php">Projets</a></li>
+          <li><a href="contact.php">Contact</a></li>
         </ul>
       </div>
 
@@ -50,11 +50,11 @@
       <div class="col-lg-2 col-6 footer-links">
         <h4>Nos Services</h4>
         <ul>
-          <li><a href="#">Conseil & Gestion</a></li>
-          <li><a href="#">BTP & Travaux Techniques</a></li>
-          <li><a href="#">Commerce & Import-Export</a></li>
-          <li><a href="#">Informatique & Numérique</a></li>
-          <li><a href="#">Logistique & Transport</a></li>
+          <li><a href="service-details.php?service=conseil-gestion">Conseil & Gestion</a></li>
+          <li><a href="service-details.php?service=btp">BTP & Travaux Techniques</a></li>
+          <li><a href="service-details.php?service=commerce-import-export">Commerce & Import-Export</a></li>
+          <li><a href="service-details.php?service=informatique">Informatique & Numérique</a></li>
+          <li><a href="service-details.php?service=logistique-transport">Logistique & Transport</a></li>
         </ul>
       </div>
 

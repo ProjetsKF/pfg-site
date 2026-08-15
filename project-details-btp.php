@@ -1,11 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
  <title> Projets | Travaux Techniques & Installation Électrique | PFG ASSURE SERVICES</title>
-  <meta name="description" content="">
+  <meta name="description" content="Découvrez un projet de travaux techniques et d’installation électrique présenté par PFG ASSURE SERVICES, avec ses interventions et domaines couverts.">
+  <link rel="canonical" href="https://www.pfgassureservices.com/project-details-btp.php">
+  <link rel="alternate" hreflang="fr" href="https://www.pfgassureservices.com/project-details-btp.php">
+  <link rel="alternate" hreflang="en" href="https://www.pfgassureservices.com/en/project-details-btp.php">
+  <link rel="alternate" hreflang="x-default" href="https://www.pfgassureservices.com/project-details-btp.php">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CD">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Projets | Travaux Techniques &amp; Installation Électrique | PFG ASSURE SERVICES">
+  <meta property="og:description" content="Découvrez un projet de travaux techniques et d’installation électrique présenté par PFG ASSURE SERVICES, avec ses interventions et domaines couverts.">
+  <meta property="og:url" content="https://www.pfgassureservices.com/project-details-btp.php">
+  <meta property="og:image" content="https://www.pfgassureservices.com/assets/img/construction/btp.JPG">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -22,8 +33,6 @@
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
    <link href="assets/css/custom.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -124,10 +133,7 @@ Amélioration des infrastructures et respect des normes techniques locales.
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>

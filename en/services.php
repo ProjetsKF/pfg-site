@@ -5,7 +5,18 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Services | PFG ASSURE SERVICES SARL DRC</title>
-  <meta name="description" content="">
+  <meta name="description" content="Explore PFG ASSURE SERVICES services in IT, human resources, construction, consulting, logistics, transport and international trade in the DRC.">
+  <link rel="canonical" href="https://www.pfgassureservices.com/en/services.php">
+  <link rel="alternate" hreflang="fr" href="https://www.pfgassureservices.com/services.php">
+  <link rel="alternate" hreflang="en" href="https://www.pfgassureservices.com/en/services.php">
+  <link rel="alternate" hreflang="x-default" href="https://www.pfgassureservices.com/services.php">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fr_CD">
+  <meta property="og:title" content="Services | PFG ASSURE SERVICES SARL DRC">
+  <meta property="og:description" content="Explore PFG ASSURE SERVICES services in IT, human resources, construction, consulting, logistics, transport and international trade in the DRC.">
+  <meta property="og:url" content="https://www.pfgassureservices.com/en/services.php">
+  <meta property="og:image" content="https://www.pfgassureservices.com/assets/img/construction/debut.JPG">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -22,8 +33,6 @@
   <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="../assets/css/custom.css" rel="stylesheet">
   <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="../assets/css/main.css" rel="stylesheet">
@@ -41,7 +50,7 @@
         <h1 class="mb-2 mb-lg-0">Services</h1>
         <nav class="breadcrumbs">
           <ol>
-            <li><a href="../index.php">Home</a></li>
+            <li><a href="index.php">Home</a></li>
             <li class="current">Services</li>
           </ol>
         </nav>
@@ -72,7 +81,7 @@
                 <span><i class="bi bi-check-circle"></i> Digital Solutions</span>
                 <span><i class="bi bi-check-circle"></i> Digital Transformation Support</span>
               </div>
-              <a href="../service-details.php" class="service-link">
+              <a href="service-details.php?service=informatique" class="service-link">
                 Learn more <i class="bi bi-arrow-right"></i>
               </a>
             </div>
@@ -96,7 +105,7 @@
                 <span><i class="bi bi-check-circle"></i> Training & Capacity Building</span>
                 <span><i class="bi bi-check-circle"></i> Organizational Structuring</span>
               </div>
-              <a href="../service-details.php" class="service-link">
+              <a href="service-details.php?service=ressources-humaines" class="service-link">
                 Learn more <i class="bi bi-arrow-right"></i>
               </a>
             </div>
@@ -119,7 +128,7 @@
                 <span><i class="bi bi-check-circle"></i> Technical Installations</span>
                 <span><i class="bi bi-check-circle"></i> Maintenance & Rehabilitation</span>
               </div>
-              <a href="../service-details.php" class="service-link">
+              <a href="service-details.php?service=btp" class="service-link">
                 Learn more <i class="bi bi-arrow-right"></i>
               </a>
             </div>
@@ -154,6 +163,9 @@
                   <div class="service-list-content">
                     <h4>Consulting & Management</h4>
                     <p>Strategic and organizational consulting for businesses.</p>
+                    <a href="service-details.php?service=conseil-gestion" class="d-inline-flex align-items-center gap-2 mt-2 fw-semibold text-decoration-none">
+                      Learn more <i class="bi bi-arrow-right"></i>
+                    </a>
                   </div>
                 </div>
 
@@ -164,6 +176,9 @@
                   <div class="service-list-content">
                     <h4>Logistics & Transport</h4>
                     <p>Logistics coordination and tailored transport services.</p>
+                    <a href="service-details.php?service=logistique-transport" class="d-inline-flex align-items-center gap-2 mt-2 fw-semibold text-decoration-none">
+                      Learn more <i class="bi bi-arrow-right"></i>
+                    </a>
                   </div>
                 </div>
 
@@ -174,6 +189,9 @@
                   <div class="service-list-content">
                     <h4>Trade & Import-Export</h4>
                     <p>Sales, distribution and international trade operations.</p>
+                    <a href="service-details.php?service=commerce-import-export" class="d-inline-flex align-items-center gap-2 mt-2 fw-semibold text-decoration-none">
+                      Learn more <i class="bi bi-arrow-right"></i>
+                    </a>
                   </div>
                 </div>
 
@@ -208,10 +226,7 @@
 
   <!-- Vendor JS Files -->
   <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="../assets/vendor/php-email-form/validate.js"></script>
   <script src="../assets/vendor/aos/aos.js"></script>
-  <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
 
   <!-- Main JS File -->
   <script src="../assets/js/main.js"></script>

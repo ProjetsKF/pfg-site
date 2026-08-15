@@ -1,29 +1,79 @@
 <?php
 
+ini_set('display_errors', '0');
+
+require_once __DIR__ . '/../includes/form-security.php';
+
+pfg_form_require_post();
+pfg_form_require_empty_honeypot();
+pfg_form_require_valid_csrf();
+
+if (!pfg_form_rate_limit('quote', 5, 600)) {
+    pfg_form_abort(429);
+}
+
+$name = '';
+$email = '';
+$phone = '';
+$type = '';
+$timeline = '';
+$budget = '';
+$message = '';
+
+$allowedTypes = array('it', 'rh', 'btp', 'logistique', 'conseil', 'autre');
+$allowedTimelines = array(
+    'urgent',
+    '1-3mois',
+    '3-6mois',
+    '6-12mois',
+    'planification',
+    '1-3months',
+    '3-6months',
+    '6-12months',
+    'planning'
+);
+
+if (!pfg_form_post_string('name', 120, true, $name)
+    || !pfg_form_post_string('email', 254, true, $email)
+    || !pfg_form_post_string('phone', 50, true, $phone)
+    || !pfg_form_post_string('type', 50, true, $type)
+    || !pfg_form_post_string('timeline', 50, true, $timeline)
+    || !pfg_form_post_string('budget', 100, false, $budget)
+    || !pfg_form_post_string('message', 5000, true, $message)
+    || !pfg_form_valid_email($email)
+    || !pfg_form_header_safe($name)
+    || preg_match('/^[0-9+().[:space:]-]{6,50}$/', $phone) !== 1
+    || !in_array($type, $allowedTypes, true)
+    || !in_array($timeline, $allowedTimelines, true)) {
+    pfg_form_abort(422);
+}
+
+pfg_form_require_valid_turnstile();
+
 require __DIR__ . '/../vendor/autoload.php';
 
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
+$mailConfigPath = __DIR__ . '/../config/mail.local.php';
+
+if (!is_file($mailConfigPath) || !is_readable($mailConfigPath)) {
+    http_response_code(500);
+    echo 'Erreur : service de messagerie temporairement indisponible.';
+    exit;
+}
+
+$mailConfig = require $mailConfigPath;
+
+if (!is_array($mailConfig)) {
+    http_response_code(500);
+    echo 'Erreur : service de messagerie temporairement indisponible.';
+    exit;
+}
+
 $mail = new PHPMailer(true);
 
 try {
-
-    /* ===============================
-       1. RÉCUPÉRATION + VALIDATION
-    =============================== */
-
-    $name     = isset($_POST['name']) ? trim($_POST['name']) : '';
-    $email    = isset($_POST['email']) ? filter_var($_POST['email'], FILTER_VALIDATE_EMAIL) : false;
-    $phone    = isset($_POST['phone']) ? trim($_POST['phone']) : '';
-    $type     = isset($_POST['type']) ? trim($_POST['type']) : '';
-    $timeline = isset($_POST['timeline']) ? trim($_POST['timeline']) : '';
-    $budget   = isset($_POST['budget']) ? trim($_POST['budget']) : '';
-    $message  = isset($_POST['message']) ? trim($_POST['message']) : '';
-
-    if (!$name || !$email || !$phone || !$type || !$timeline || !$message) {
-        throw new Exception('Formulaire incomplet ou invalide.');
-    }
 
     /* ===============================
        2. CONFIGURATION SMTP
@@ -33,19 +83,19 @@ try {
     $mail->Encoding = 'base64';
 
     $mail->isSMTP();
-    $mail->Host       = 'mail.pfgassureservices.com';
-    $mail->SMTPAuth   = true;
-    $mail->Username   = 'contact@pfgassureservices.com';
-    $mail->Password   = '0994699173PfgAssure';
-    $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
-    $mail->Port       = 465;
+    $mail->Host       = $mailConfig['host'];
+    $mail->SMTPAuth   = $mailConfig['smtp_auth'];
+    $mail->Username   = $mailConfig['username'];
+    $mail->Password   = $mailConfig['password'];
+    $mail->SMTPSecure = $mailConfig['encryption'];
+    $mail->Port       = $mailConfig['port'];
 
     /* ===============================
        3. ADRESSES
     =============================== */
 
-    $mail->setFrom('contact@pfgassureservices.com', 'PFG ASSURE SERVICES');
-    $mail->addAddress('contact@pfgassureservices.com');
+    $mail->setFrom($mailConfig['from_address'], $mailConfig['from_name']);
+    $mail->addAddress($mailConfig['from_address']);
     $mail->addReplyTo($email, $name);
 
     /* ===============================
@@ -87,8 +137,11 @@ try {
     =============================== */
 
     $mail->send();
+    header('Content-Type: text/plain; charset=UTF-8');
+    header('Cache-Control: no-store');
     echo 'OK';
 
 } catch (Exception $e) {
-    echo 'Erreur : ' . $mail->ErrorInfo;
+    error_log('PFG quote mail error: ' . $e->getMessage() . ' | ' . $mail->ErrorInfo);
+    pfg_form_abort(500);
 }

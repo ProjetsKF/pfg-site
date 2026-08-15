@@ -1,11 +1,27 @@
+<?php
+require_once __DIR__ . '/includes/form-security.php';
+$formCsrfToken = pfg_form_csrf_token();
+$turnstileSiteKey = pfg_turnstile_site_key();
+?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Demande de Devis - PFG ASSURE SERVICES</title>
-  <meta name="description" content="">
+  <meta name="description" content="Demandez un devis à PFG ASSURE SERVICES SARL pour un projet numérique, RH, BTP, logistique, conseil, marketing ou communication en RDC.">
+  <link rel="canonical" href="https://www.pfgassureservices.com/quote.php">
+  <link rel="alternate" hreflang="fr" href="https://www.pfgassureservices.com/quote.php">
+  <link rel="alternate" hreflang="en" href="https://www.pfgassureservices.com/en/quote.php">
+  <link rel="alternate" hreflang="x-default" href="https://www.pfgassureservices.com/quote.php">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CD">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Demande de Devis - PFG ASSURE SERVICES">
+  <meta property="og:description" content="Demandez un devis à PFG ASSURE SERVICES SARL pour un projet numérique, RH, BTP, logistique, conseil, marketing ou communication en RDC.">
+  <meta property="og:url" content="https://www.pfgassureservices.com/quote.php">
+  <meta property="og:image" content="https://www.pfgassureservices.com/assets/img/construction/debut.JPG">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -22,8 +38,6 @@
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/css/custom.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -132,6 +146,11 @@
             <div class="col-lg-6">
               <div class="quote-form-wrapper">
                 <form action="forms/quote.php" method="post" class="php-email-form">
+                  <input type="hidden" name="csrf_token" value="<?php echo pfg_form_escape($formCsrfToken); ?>">
+                  <div class="pfg-honeypot" aria-hidden="true">
+                    <label for="quote-company-website">Ne pas remplir ce champ</label>
+                    <input type="text" id="quote-company-website" name="company_website" tabindex="-1" autocomplete="off">
+                  </div>
 
                   <div class="form-header">
                     <h4>Demandez votre devis gratuit</h4>
@@ -141,12 +160,12 @@
                   <div class="row">
                     <div class="col-md-6">
                       <div class="form-group">
-                        <input type="text" name="name" class="form-control" placeholder="Votre nom" required="">
+                        <input type="text" name="name" class="form-control" placeholder="Votre nom" maxlength="120" required="">
                       </div>
                     </div>
                     <div class="col-md-6">
                       <div class="form-group">
-                        <input type="email" name="email" class="form-control" placeholder="Votre email" required="">
+                        <input type="email" name="email" class="form-control" placeholder="Votre email" maxlength="254" required="">
                       </div>
                     </div>
                   </div>
@@ -154,7 +173,7 @@
                   <div class="row">
                     <div class="col-md-6">
                       <div class="form-group">
-                        <input type="tel" name="phone" class="form-control" placeholder="Votre téléphone" required="">
+                        <input type="tel" name="phone" class="form-control" placeholder="Votre téléphone" maxlength="50" required="">
                       </div>
                     </div>
                     <div class="col-md-6">
@@ -187,14 +206,16 @@
                     </div>
                     <div class="col-md-6">
                       <div class="form-group">
-                        <input type="text" name="budget" class="form-control" placeholder="Budget estimatif (optionnel)">
+                        <input type="text" name="budget" class="form-control" placeholder="Budget estimatif (optionnel)" maxlength="100">
                       </div>
                     </div>
                   </div>
 
                   <div class="form-group">
-                    <textarea class="form-control" name="message" rows="5" placeholder="Détails du projet - Décrivez vos besoins et exigences spécifiques..." required=""></textarea>
+                    <textarea class="form-control" name="message" rows="5" placeholder="Détails du projet - Décrivez vos besoins et exigences spécifiques..." maxlength="5000" required=""></textarea>
                   </div>
+
+                  <div class="cf-turnstile" data-sitekey="<?php echo pfg_form_escape($turnstileSiteKey); ?>"></div>
 
                   <div class="loading">Envoi en cours...</div>
                   <div class="error-message"></div>
@@ -230,10 +251,9 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>

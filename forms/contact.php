@@ -1,9 +1,54 @@
 <?php
 
+ini_set('display_errors', '0');
+
+require_once __DIR__ . '/../includes/form-security.php';
+
+pfg_form_require_post();
+pfg_form_require_empty_honeypot();
+pfg_form_require_valid_csrf();
+
+if (!pfg_form_rate_limit('contact', 5, 600)) {
+    pfg_form_abort(429);
+}
+
+$name = '';
+$email = '';
+$subject = '';
+$message = '';
+
+if (!pfg_form_post_string('name', 120, true, $name)
+    || !pfg_form_post_string('email', 254, true, $email)
+    || !pfg_form_post_string('subject', 150, true, $subject)
+    || !pfg_form_post_string('message', 5000, true, $message)
+    || !pfg_form_valid_email($email)
+    || !pfg_form_header_safe($name)
+    || !pfg_form_header_safe($subject)) {
+    pfg_form_abort(422);
+}
+
+pfg_form_require_valid_turnstile();
+
 require __DIR__ . '/../vendor/autoload.php';
 
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
+
+$mailConfigPath = __DIR__ . '/../config/mail.local.php';
+
+if (!is_file($mailConfigPath) || !is_readable($mailConfigPath)) {
+    http_response_code(500);
+    echo 'Erreur : service de messagerie temporairement indisponible.';
+    exit;
+}
+
+$mailConfig = require $mailConfigPath;
+
+if (!is_array($mailConfig)) {
+    http_response_code(500);
+    echo 'Erreur : service de messagerie temporairement indisponible.';
+    exit;
+}
 
 $mail = new PHPMailer(true);
 
@@ -12,25 +57,25 @@ $mail->Encoding = 'base64';
 
 try {
 
-    $name    = htmlspecialchars($_POST['name']);
-    $email   = htmlspecialchars($_POST['email']);
-    $subject = htmlspecialchars($_POST['subject']);
-    $message = htmlspecialchars($_POST['message']);
+    $safeName = pfg_form_escape($name);
+    $safeEmail = pfg_form_escape($email);
+    $safeSubject = pfg_form_escape($subject);
+    $safeMessage = nl2br(pfg_form_escape($message));
 
     $mail->CharSet = 'UTF-8';
     $mail->Encoding = 'base64';
 
     // CONFIGURATION SMTP (celle que tu utilises déjà)
     $mail->isSMTP();
-    $mail->Host       = 'mail.pfgassureservices.com';
-    $mail->SMTPAuth   = true;
-    $mail->Username   = 'contact@pfgassureservices.com';
-    $mail->Password   = '0994699173PfgAssure';
-    $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
-    $mail->Port       = 465;
+    $mail->Host       = $mailConfig['host'];
+    $mail->SMTPAuth   = $mailConfig['smtp_auth'];
+    $mail->Username   = $mailConfig['username'];
+    $mail->Password   = $mailConfig['password'];
+    $mail->SMTPSecure = $mailConfig['encryption'];
+    $mail->Port       = $mailConfig['port'];
 
-    $mail->setFrom('contact@pfgassureservices.com', 'PFG ASSURE SERVICES');
-    $mail->addAddress('contact@pfgassureservices.com');
+    $mail->setFrom($mailConfig['from_address'], $mailConfig['from_name']);
+    $mail->addAddress($mailConfig['from_address']);
     $mail->addReplyTo($email, $name);
 
     $mail->isHTML(true);
@@ -49,10 +94,10 @@ try {
             Nouveau message de contact
         </h2>
 
-        <p><strong>Nom :</strong> $name</p>
-        <p><strong>Email :</strong> $email</p>
-        <p><strong>Sujet :</strong> $subject</p>
-        <p><strong>Message :</strong><br>$message</p>
+        <p><strong>Nom :</strong> $safeName</p>
+        <p><strong>Email :</strong> $safeEmail</p>
+        <p><strong>Sujet :</strong> $safeSubject</p>
+        <p><strong>Message :</strong><br>$safeMessage</p>
 
         <hr style='margin:25px 0;'>
 
@@ -73,8 +118,11 @@ $mail->addEmbeddedImage(
 );
 
     $mail->send();
-    echo "OK";
+    header('Content-Type: text/plain; charset=UTF-8');
+    header('Cache-Control: no-store');
+    echo 'OK';
 
 } catch (Exception $e) {
-    echo "Erreur : {$mail->ErrorInfo}";
+    error_log('PFG contact mail error: ' . $e->getMessage() . ' | ' . $mail->ErrorInfo);
+    pfg_form_abort(500);
 }

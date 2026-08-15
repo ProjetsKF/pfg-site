@@ -1,11 +1,27 @@
+<?php
+require_once __DIR__ . '/includes/form-security.php';
+$formCsrfToken = pfg_form_csrf_token();
+$turnstileSiteKey = pfg_turnstile_site_key();
+?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title> Contact | PFG ASSURE SERVICES SARL RDC</title>
-  <meta name="description" content="">
+  <meta name="description" content="Contactez PFG ASSURE SERVICES SARL à Kolwezi pour présenter votre besoin, poser une question ou échanger sur un projet professionnel.">
+  <link rel="canonical" href="https://www.pfgassureservices.com/contact.php">
+  <link rel="alternate" hreflang="fr" href="https://www.pfgassureservices.com/contact.php">
+  <link rel="alternate" hreflang="en" href="https://www.pfgassureservices.com/en/contact.php">
+  <link rel="alternate" hreflang="x-default" href="https://www.pfgassureservices.com/contact.php">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CD">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Contact | PFG ASSURE SERVICES SARL RDC">
+  <meta property="og:description" content="Contactez PFG ASSURE SERVICES SARL à Kolwezi pour présenter votre besoin, poser une question ou échanger sur un projet professionnel.">
+  <meta property="og:url" content="https://www.pfgassureservices.com/contact.php">
+  <meta property="og:image" content="https://www.pfgassureservices.com/assets/img/construction/debut.JPG">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -22,8 +38,6 @@
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
     <link href="assets/css/custom.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -156,26 +170,33 @@
             </p>
 
             <form action="forms/contact.php" method="post" class="php-email-form">
+              <input type="hidden" name="csrf_token" value="<?php echo pfg_form_escape($formCsrfToken); ?>">
+              <div class="pfg-honeypot" aria-hidden="true">
+                <label for="contact-company-website">Ne pas remplir ce champ</label>
+                <input type="text" id="contact-company-website" name="company_website" tabindex="-1" autocomplete="off">
+              </div>
 
               <div class="form-floating mb-3">
-                <input type="text" class="form-control" id="nameInput" name="name" placeholder="Nom complet" required="">
+                <input type="text" class="form-control" id="nameInput" name="name" placeholder="Nom complet" maxlength="120" required="">
                 <label for="nameInput">Nom complet</label>
               </div>
 
               <div class="form-floating mb-3">
-                <input type="email" class="form-control" id="emailInput" name="email" placeholder="Adresse Email" required="">
+                <input type="email" class="form-control" id="emailInput" name="email" placeholder="Adresse Email" maxlength="254" required="">
                 <label for="emailInput">Adresse Email</label>
               </div>
 
               <div class="form-floating mb-3">
-                <input type="text" class="form-control" id="subjectInput" name="subject" placeholder="Sujet" required="">
+                <input type="text" class="form-control" id="subjectInput" name="subject" placeholder="Sujet" maxlength="150" required="">
                 <label for="subjectInput">Sujet</label>
               </div>
 
               <div class="form-floating mb-3">
-                <textarea class="form-control" id="messageInput" name="message" rows="5" placeholder="Votre message" style="height: 150px" required=""></textarea>
+                <textarea class="form-control" id="messageInput" name="message" rows="5" placeholder="Votre message" style="height: 150px" maxlength="5000" required=""></textarea>
                 <label for="messageInput">Votre message</label>
               </div>
+
+              <div class="cf-turnstile" data-sitekey="<?php echo pfg_form_escape($turnstileSiteKey); ?>"></div>
 
               <div class="my-3">
                 <div class="loading">Envoi en cours...</div>
@@ -210,10 +231,9 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>

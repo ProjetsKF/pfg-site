@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /config/
+Disallow: /forms/
+Disallow: /includes/
+Disallow: /vendor/
+Disallow: /en/includes/
+Disallow: /info.php
+
+Sitemap: https://www.pfgassureservices.com/sitemap.xml

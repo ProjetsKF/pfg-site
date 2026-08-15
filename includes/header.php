@@ -26,7 +26,7 @@
       </div>
     </div><!-- End Top Bar -->
 
-    <div class="branding d-flex align-items-cente">
+    <div class="branding d-flex align-items-center">
 
       <div class="container position-relative d-flex align-items-center justify-content-between">
         <a href="index.php" class="logo d-flex align-items-center">
@@ -53,7 +53,7 @@
             <i class="bi bi-people"></i><span>Équipe</span></a></li>
 
           <li class="dropdown">
-          <a href="#"><i class="bi bi-grid"></i><span>Plus</span><i class="bi bi-chevron-down ms-auto"></i></a>
+          <a href="#" class="toggle-dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-grid"></i><span>Plus</span><i class="bi bi-chevron-down ms-auto"></i></a>
           <ul class="dropdown-menu">      
           <li><a href="quote.php" class="<?= $p=='quote.php'?'active':'' ?>">Demande de devis</a></li>
           <li><a href="terms.php" class="<?= $p=='terms.php'?'active':'' ?>">Conditions</a></li>
@@ -72,13 +72,16 @@
   <a href="#" class="lang-option active">
     <img src="https://flagcdn.com/w20/fr.png" alt="FR"> FR
   </a>
-  <a href="en/home.php" class="lang-option">
+  <a href="en/index.php" class="lang-option">
     <img src="https://flagcdn.com/w20/us.png" alt="EN"> EN
   </a>
 </div>
 
 <!-- Google Translate widget (invisible) -->
 <div id="google_translate_element"></div>
+
+      </div><!-- End .container -->
+    </div><!-- End .branding -->
 
   </header>
 
