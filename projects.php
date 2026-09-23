@@ -193,6 +193,63 @@
 </div>
 <!-- End Project Item -->
 
+
+<div class="project-item" data-aos="zoom-in" data-aos-delay="300">
+  <div class="project-content">
+
+    <div class="project-header">
+      <span class="project-category">Immobilier & Numérique</span>
+      <span class="project-status planning">Prototype</span>
+    </div>
+
+    <h3 class="project-title">
+      SNIGGI – Système Numérique Intégré de Gestion Locative et de Gouvernance Immobilière
+    </h3>
+
+    <div class="project-details">
+      <div class="project-info">
+
+        <p>
+          SNIGGI est une plateforme numérique intégrée dédiée à la gestion locative et à la gouvernance immobilière. Elle connecte locataires, bailleurs, agences immobilières, commissionnaires et institutions dans un environnement numérique centralisé.
+        </p>
+
+        <div class="project-specs">
+          <span class="spec-item">
+            <i class="bi bi-building"></i>
+            Gestion locative numérique
+          </span>
+          <span class="spec-item">
+            <i class="bi bi-shield-check"></i>
+            Gouvernance immobilière
+          </span>
+        </div>
+
+      </div>
+
+      <div class="project-location">
+        <i class="bi bi-geo-alt-fill"></i>
+        <span>Lualaba – RDC</span>
+      </div>
+    </div>
+
+    <a href="project-details.php" class="project-link">
+      <span>Voir le projet</span>
+      <i class="bi bi-arrow-right"></i>
+    </a>
+
+  </div>
+
+  <div class="project-visual">
+    <img src="assets/img/construction/mobilier.JPG"
+         alt="Prototype SNIGGI – Gestion locative et gouvernance immobilière"
+         class="img-fluid">
+    <div class="project-badge">
+      <i class="bi bi-building"></i>
+    </div>
+  </div>
+</div>
+<!-- End Project Item -->
+
          
           <div class="project-item" data-aos="zoom-in" data-aos-delay="300">
   <div class="project-content">
